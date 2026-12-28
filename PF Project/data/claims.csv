@@ -1,0 +1,11 @@
+policy_id,amount,payout,status
+P01,20000,17500,Approved
+P02,250000,0,Rejected
+P03,2000,0,Approved
+P05,50000,47500,Approved
+P07,30000,27500,Approved
+P08,120000,0,Rejected
+P03,15000,12500,Approved
+P03,2000,0,Approved
+P09,400,0,Approved
+P02,2000,0,Approved

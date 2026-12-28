@@ -1,0 +1,12 @@
+The following YouTube tutorials were also used as learning references for Python programming concepts and project development.
+
+YouTube Reference Links:
+
+Menu-Driven Python Application: https://www.youtube.com/watch?v=F8vNQWkTe4w
+
+Python File Handling and Exception Handling: https://www.youtube.com/watch?v=crluPcyuchU
+
+Menu-Driven Application with Login System: https://www.youtube.com/watch?v=9DTecsLxTvc
+
+Python File Handling, Modules and Packages: https://www.youtube.com/watch?v=bFgY1tFs9fc
+

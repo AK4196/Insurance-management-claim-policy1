@@ -1,0 +1,7 @@
+TEST FILE STARTED
+Functions Imported Successfully
+Low Premium: 2000.0
+High Premium: 6000.0
+Normal Claim: ('Approved', 17500)
+Zero Claim: ('Rejected', 0)
+TESTING COMPLETED
